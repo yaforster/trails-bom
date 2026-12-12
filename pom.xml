@@ -5,7 +5,7 @@
     <modelVersion>4.0.0</modelVersion>
     <groupId>io.github.yaforster</groupId>
     <artifactId>trails-bom</artifactId>
-    <version>0.0.1</version>
+    <version>0.1.0</version>
     <packaging>pom</packaging>
     <name>Trails BOM</name>
     <description>Tested version alignment for Trails SDK and official adapters.</description>
@@ -36,7 +36,16 @@
         <url>https://github.com/yaforster/trails-bom/issues</url>
     </issueManagement>
     <properties>
-        <trails.version>0.0.1</trails.version>
+        <trails-sdk.version>0.1.0</trails-sdk.version>
+        <trails-mcp.version>0.0.1</trails-mcp.version>
+        <trails-db-mysql.version>0.0.1</trails-db-mysql.version>
+        <trails-db-h2.version>0.0.1</trails-db-h2.version>
+        <trails-run-grid.version>0.1.0</trails-run-grid.version>
+        <trails-run-local-webdriver.version>0.1.0</trails-run-local-webdriver.version>
+        <trails-notifier-smtp.version>0.0.1</trails-notifier-smtp.version>
+        <trails-printer-pdf.version>0.0.1</trails-printer-pdf.version>
+        <trails-auth-oidc-jwt.version>0.0.1</trails-auth-oidc-jwt.version>
+        <trails-auth-none.version>0.0.1</trails-auth-none.version>
         <selenium-bom.version>4.44.0</selenium-bom.version>
         <spotless-maven-plugin.version>3.10.4</spotless-maven-plugin.version>
         <spotless-maven-plugin.eclipse.version>4.41</spotless-maven-plugin.eclipse.version>
@@ -46,7 +55,7 @@
             <dependency>
                 <groupId>io.github.yaforster</groupId>
                 <artifactId>trails-mcp</artifactId>
-                <version>${trails.version}</version>
+                <version>${trails-mcp.version}</version>
             </dependency>
             <dependency>
                 <groupId>org.seleniumhq.selenium</groupId>
@@ -58,42 +67,47 @@
             <dependency>
                 <groupId>io.github.yaforster</groupId>
                 <artifactId>trails-sdk</artifactId>
-                <version>${trails.version}</version>
+                <version>${trails-sdk.version}</version>
             </dependency>
             <dependency>
                 <groupId>io.github.yaforster</groupId>
                 <artifactId>trails-db-mysql</artifactId>
-                <version>${trails.version}</version>
+                <version>${trails-db-mysql.version}</version>
+            </dependency>
+            <dependency>
+                <groupId>io.github.yaforster</groupId>
+                <artifactId>trails-db-h2</artifactId>
+                <version>${trails-db-h2.version}</version>
             </dependency>
             <dependency>
                 <groupId>io.github.yaforster</groupId>
                 <artifactId>trails-run-grid</artifactId>
-                <version>${trails.version}</version>
+                <version>${trails-run-grid.version}</version>
             </dependency>
             <dependency>
                 <groupId>io.github.yaforster</groupId>
                 <artifactId>trails-run-local-webdriver</artifactId>
-                <version>${trails.version}</version>
+                <version>${trails-run-local-webdriver.version}</version>
             </dependency>
             <dependency>
                 <groupId>io.github.yaforster</groupId>
                 <artifactId>trails-notifier-smtp</artifactId>
-                <version>${trails.version}</version>
+                <version>${trails-notifier-smtp.version}</version>
             </dependency>
             <dependency>
                 <groupId>io.github.yaforster</groupId>
                 <artifactId>trails-printer-pdf</artifactId>
-                <version>${trails.version}</version>
+                <version>${trails-printer-pdf.version}</version>
             </dependency>
             <dependency>
                 <groupId>io.github.yaforster</groupId>
                 <artifactId>trails-auth-oidc-jwt</artifactId>
-                <version>${trails.version}</version>
+                <version>${trails-auth-oidc-jwt.version}</version>
             </dependency>
             <dependency>
                 <groupId>io.github.yaforster</groupId>
                 <artifactId>trails-auth-none</artifactId>
-                <version>${trails.version}</version>
+                <version>${trails-auth-none.version}</version>
             </dependency>
         </dependencies>
     </dependencyManagement>
