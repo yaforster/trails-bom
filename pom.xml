@@ -5,7 +5,7 @@
     <modelVersion>4.0.0</modelVersion>
     <groupId>io.github.yaforster</groupId>
     <artifactId>trails-bom</artifactId>
-    <version>0.1.0</version>
+    <version>0.2.0</version>
     <packaging>pom</packaging>
     <name>Trails BOM</name>
     <description>Tested version alignment for Trails SDK and official adapters.</description>
@@ -36,7 +36,7 @@
         <url>https://github.com/yaforster/trails-bom/issues</url>
     </issueManagement>
     <properties>
-        <trails-sdk.version>0.1.0</trails-sdk.version>
+        <trails-sdk.version>0.2.0</trails-sdk.version>
         <trails-mcp.version>0.0.1</trails-mcp.version>
         <trails-db-mysql.version>0.0.1</trails-db-mysql.version>
         <trails-db-h2.version>0.0.1</trails-db-h2.version>
