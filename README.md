@@ -8,18 +8,18 @@ credential-free, unrestricted access with one shared profile. Including both fai
 
 The Trails BOM provides dependency version alignment for the Trails SDK and adapters. Each Trails artifact has its own version property because components can reach a release independently. Update an artifact's property when that artifact is released; do not infer every component's version from the BOM version.
 
-For BOM `0.2.0`, the SDK is at `0.2.0`, the browser adapters remain at `0.1.0`, and the other managed adapters remain at `0.0.1`:
+For BOM `0.4.0`, the SDK, persistence adapters, browser adapters, and PDF printer are at `0.4.0`; unrelated managed adapters retain their existing versions:
 
 | Artifact | Managed version |
 | --- | --- |
-| `trails-sdk` | `0.2.0` |
-| `trails-run-grid` | `0.1.0` |
-| `trails-run-local-webdriver` | `0.1.0` |
+| `trails-sdk` | `0.4.0` |
+| `trails-run-grid` | `0.4.0` |
+| `trails-run-local-webdriver` | `0.4.0` |
 | `trails-mcp` | `0.0.1` |
-| `trails-db-mysql` | `0.0.1` |
-| `trails-db-h2` | `0.0.1` |
+| `trails-db-mysql` | `0.4.0` |
+| `trails-db-h2` | `0.4.0` |
 | `trails-notifier-smtp` | `0.0.1` |
-| `trails-printer-pdf` | `0.0.1` |
+| `trails-printer-pdf` | `0.4.0` |
 | `trails-auth-oidc-jwt` | `0.0.1` |
 | `trails-auth-none` | `0.0.1` |
 
