@@ -8,20 +8,20 @@ credential-free, unrestricted access with one shared profile. Including both fai
 
 The Trails BOM provides dependency version alignment for the Trails SDK and adapters. Each Trails artifact has its own version property because components can reach a release independently. Update an artifact's property when that artifact is released; do not infer every component's version from the BOM version.
 
-For BOM `0.6.0`, the SDK and browser adapters are at `0.6.0`; other managed adapters retain their existing versions:
+For BOM `0.7.0`, the maintained GitHub components are aligned to `0.7.0`. Optional components retain their versions:
 
 | Artifact | Managed version |
 | --- | --- |
-| `trails-sdk` | `0.6.0` |
-| `trails-run-grid` | `0.6.0` |
-| `trails-run-local-webdriver` | `0.6.0` |
+| `trails-sdk` | `0.7.0` |
+| `trails-run-grid` | `0.7.0` |
+| `trails-run-local-webdriver` | `0.7.0` |
 | `trails-mcp` | `0.0.1` |
-| `trails-db-mysql` | `0.4.0` |
-| `trails-db-h2` | `0.4.0` |
-| `trails-notifier-smtp` | `0.0.1` |
-| `trails-printer-pdf` | `0.4.0` |
+| `trails-db-mysql` | `0.7.0` |
+| `trails-db-h2` | `0.7.0` |
+| `trails-notifier-smtp` | `0.7.0` |
+| `trails-printer-pdf` | `0.7.0` |
 | `trails-auth-oidc-jwt` | `0.0.1` |
-| `trails-auth-none` | `0.0.1` |
+| `trails-auth-none` | `0.7.0` |
 
 This includes `trails-printer-pdf`, the standard zero-configuration implementation of the required printing port.
 Dependency management aligns its version; consumers still add the adapter as an explicit dependency.
@@ -32,7 +32,7 @@ Dependency management aligns its version; consumers still add the adapter as an 
         <dependency>
             <groupId>io.github.yaforster</groupId>
             <artifactId>trails-bom</artifactId>
-            <version>0.6.0</version>
+            <version>0.7.0</version>
             <type>pom</type>
             <scope>import</scope>
         </dependency>
